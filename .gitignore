@@ -1,0 +1,13 @@
+.DS_Store
+node_modules
+dist
+.env
+.env.*
+!.env.example
+supabase/.temp
+supabase/.branches
+*.tsbuildinfo
+# Prosjektdokumenter (spesifikasjon) – fjern disse linjene hvis de skal i repoet
+InnsideRadar-Codex*.md
+*.docx
+*.timestamp-*.mjs

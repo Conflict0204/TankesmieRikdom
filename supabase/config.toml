@@ -1,0 +1,18 @@
+project_id = "TankesmieRikdom"
+
+[auth]
+enable_signup = false
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
+
+[auth.email]
+enable_signup = false
+enable_confirmations = true
+otp_length = 6
+otp_expiry = 3600
+
+[functions.newsweb-rss]
+verify_jwt = false
+
+[functions.ingest-newsweb]
+verify_jwt = false   # beskyttes av INGEST_SECRET i stedet; kalles av pg_cron
