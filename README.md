@@ -37,7 +37,8 @@ git push -u origin main
 4. Auth → Providers → Email: skru **av** «Allow new users to sign up» (gjøres også av `config.toml` lokalt, men sjekk i dashboardet).
 5. Auth → Users → **Add user / Invite**: opprett `ken.hellerud@pm.me`. (Uten opprettet bruker får ingen kode, fordi selvregistrering er av.) Når person 2 er klar: opprett bruker her **og** `insert into allowed_emails ...` (se kommentar i migrasjonen).
 6. Auth → URL Configuration: sett Site URL til Vercel-adressen når den finnes (og behold `http://localhost:5173`).
-7. Auth → Email Templates → «Magic Link»: bruk `{{ .Token }}` i teksten, så koden vises i e-posten (appen bruker 6-sifret kode).
+7. E-postmalen: standardmalen (uten egen SMTP) sender en **innloggingslenke**, ikke kode – det er greit, appen bruker lenken. Lenken sender deg til *Site URL*, så sett Site URL (og legg til `http://localhost:5173` under Redirect URLs) i Auth → URL Configuration.
+   Innebygd e-posttjeneste har lav sendegrense og leverer bare til medlemmer av Supabase-organisasjonen din. Sett opp egen SMTP (f.eks. Resend/Brevo) når person 2 skal inn.
 
 ### 4. Deploy funksjoner
 ```bash
