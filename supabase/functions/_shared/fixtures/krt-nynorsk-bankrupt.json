@@ -1,0 +1,25 @@
+{
+ "name": "krt-nynorsk-bankrupt",
+ "kind": "krt",
+ "description": "Nynorsk; Annan transaksjonstype; Annan valuta + 2.6.2; pris 0.",
+ "messageId": 686753,
+ "expect": [
+  {
+   "trade_type": "other",
+   "is_open_market": false,
+   "quantity": 563000,
+   "price": 0,
+   "total_amount": 0,
+   "currency": "NOK",
+   "trade_date": "2026-11-17",
+   "insider_name": "Sverre Olav Handeland",
+   "role_class": "other_exec",
+   "related_entity": "HANDELAND EIGEDOM AS",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

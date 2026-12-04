@@ -1,0 +1,35 @@
+{
+ "name": "body-ppi-sek",
+ "kind": "msg",
+ "description": "Ingen vedlegg; SEK; mangler dato.",
+ "messageId": 687017,
+ "message": {
+  "title": "Mandatory notification of trade by primary insider",
+  "publishedAt": "2026-11-19T15:19:46.281Z",
+  "issuerName": "PPI Public Property Invest AB (publ)",
+  "isCorrection": false,
+  "bodyFile": "body-ppi-sek.body.txt",
+  "attachmentFiles": []
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "body",
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": false,
+   "quantity": 5000,
+   "price": 17.83,
+   "total_amount": null,
+   "currency": "SEK",
+   "trade_date": null,
+   "insider_name": "Annika Ekström",
+   "role_class": "other_exec",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "low",
+   "source": "body"
+  }
+ ]
+}

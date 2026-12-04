@@ -11,3 +11,6 @@ supabase/.branches
 InnsideRadar-Codex*.md
 *.docx
 *.timestamp-*.mjs
+
+# Lokal supabase start-utskrift (inneholder lokale dev-nøkler)
+Development Environment Configuration.txt

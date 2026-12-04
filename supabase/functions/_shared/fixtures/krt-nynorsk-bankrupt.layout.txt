@@ -1,0 +1,121 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjonar utført av personar med leiingsansvar
+(«primærinnsidrar») og deira nærståande
+
+
+Dato sendt:            17.11.2026 / 18:05
+Mottakar:              Finanstilsynet
+Referansenummer:       24fc443d4b0e
+
+
+
+1 Om rapporteringa
+
+1.1 Rapporterer du på vegner av deg sjølv eller andre?
+På vegner av meg sjølv
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Namn
+HANDELAND SVERRE OLAV
+
+
+
+1.2.2 Rapportøres Føretaksnamn
+HANDELAND EIGEDOM AS
+
+
+
+1.3 Informasjon om primærinnsider / nærståande
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærståande føretak, skal du kryssa av for primærinnsiders nærståande føretak – ikkje for
+primærinnsider. Då får du høve til å registrera informasjon om primærinnsideren og det nærståande føretaket til primærinnsideren.
+
+
+1.3.1 Eg rapporterer som / på vegner av:
+Nærståande føretak
+
+
+
+1.6 Nærståande føretak
+
+1.6.1 Norsk eller utanlandsk føretak
+Norsk
+
+
+
+1.6.1.1 Organisasjonsnummer (til det nærståande føretaket)
+998 034 949
+
+
+
+1.6.2 Føretaksnamn (til det nærståande føretaket)
+HANDELAND EIGEDOM AS
+1.6.4 Lei-nummer (til det nærståande føretaket)
+8945009GQTTROJPRIL65
+
+
+
+1.7 Om primærinnsider
+
+1.7.1 Fullt namn
+Sverre Olav Handeland
+
+
+
+1.7.2 Stilling/Rolle
+internadvokat
+
+
+
+2 Om meldinga
+
+2.1 Er dette ei ny melding eller korrigering av tidlegare meld transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utferdaren eller deltakaren på utsleppskvotemarknaden
+
+2.2.1 Lei-kode (til utferdar eller deltakar på utsleppskvotemarknad)
+5967007LIEEXZXH9Q807
+
+
+
+2.2.2 Føretaksnamn (til utferdar eller deltakar på utsleppskvotemarknad)
+EQVA ASA
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskriving av det finansielle instrument/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0010708605
+   2.3.2.1 Utferdarnamn : Du har ikkje lagt inn informasjon her
+   2.4.1 Transaksjonstype : Annan transaksjonstype
+   2.4.2 Beskriving av transaksjonstype : Konkursåpning i Handeland Eigedom AS som eig aksjar i EQVA ASA. Aksjane er såleis ute av min
+   kontroll. Konkursbuet er opna i dag 17. november 2026, Sak 26-184453KON-THOS/TLEI
+   2.5.1 Er transaksjonen knytt til utøving av eit aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : Annan valuta
+   2.6.2 Angi valuta : NOK
+   2.8.1 Gjennomsnittleg pris per eining : 0
+   2.8.2 Aggregert volum : 563 000
+   2.8.3 Total sum : 0
+   2.9.1 Angi dato : 17.11.2026
+   2.10.1 Handelsplass : XOFF - Utanfor ein handelsplass
+
+
+
+
+Dersom det er gjennomført meir enn éin transaksjon av same type, finansielle instrument, dag og handelsplass, så kan pris og volum angivast for kvar
+transaksjon.
+2.11 Kommentar
+Handeland Eigedom AS er teke under handsaming som konkursbu, Det er ingen formell handel, men aksjane blir no underlagt konkursbuet.
+

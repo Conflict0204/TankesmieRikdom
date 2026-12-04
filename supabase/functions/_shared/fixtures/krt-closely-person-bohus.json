@@ -1,0 +1,25 @@
+{
+ "name": "krt-closely-person-bohus",
+ "kind": "krt",
+ "description": "Nærstående person (1.5.2) til CFO.",
+ "messageId": 687225,
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 5100,
+   "price": 39.0763,
+   "total_amount": 199289.13,
+   "currency": "NOK",
+   "trade_date": "2026-11-23",
+   "insider_name": "Krister Andreas Pedersen",
+   "role_class": "cfo",
+   "related_entity": "Michell Simonsen",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

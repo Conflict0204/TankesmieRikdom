@@ -1,0 +1,17 @@
+{
+ "name": "msg-correction-text-only",
+ "kind": "msg",
+ "description": "Korrigering kun i tekst: ingen handler.",
+ "messageId": 686819,
+ "message": {
+  "title": "Correction: Mandatory notification of trade - primary insider",
+  "publishedAt": "2026-11-18T12:26:58.498Z",
+  "issuerName": "Multiconsult ASA",
+  "isCorrection": false,
+  "bodyFile": "msg-correction-text-only.body.txt",
+  "attachmentFiles": []
+ },
+ "expectStatus": "no_trades",
+ "expectUsed": "none",
+ "expect": []
+}

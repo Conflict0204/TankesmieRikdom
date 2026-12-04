@@ -1,0 +1,54 @@
+{
+ "name": "annex-kongsberg-two-forms",
+ "kind": "msg",
+ "description": "Two forms in one PDF; komma som desimaltegn (332,00).",
+ "messageId": 685156,
+ "message": {
+  "title": "Mandatory notification of trade of primary insiders and close associate",
+  "publishedAt": "2026-10-29T15:56:24.751Z",
+  "issuerName": "Kongsberg Gruppen ASA",
+  "isCorrection": false,
+  "bodyFile": "annex-kongsberg-two-forms.body.txt",
+  "attachmentFiles": [
+   "annex-kongsberg-two-forms.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 600,
+   "price": 332,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-10-29",
+   "insider_name": "Thor Bærhaugen",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  },
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 29,
+   "price": 331,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-10-29",
+   "insider_name": "Thor Bærhaugen",
+   "role_class": "board",
+   "related_entity": "Anne Christine Kaupang",
+   "is_closely_associated": true,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

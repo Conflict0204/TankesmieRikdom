@@ -1,0 +1,953 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:35
+Mottaker:              Finanstilsynet
+Referansenummer:       2f7170cf4305
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+BJØRN ANDREAS FRENG ISAKSEN
+
+
+
+1.4.4 Stilling/Rolle
+Chair
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 5,589
+   2.8.2 Aggregert volum : 100 000
+   2.8.3 Total sum : 558 900
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:48
+Mottaker:              Finanstilsynet
+Referansenummer:       64490e4155c0
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+CHRISTIAN FREDERIK NESS
+
+
+
+1.4.4 Stilling/Rolle
+Director
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 4,629
+   2.8.2 Aggregert volum : 100 000
+   2.8.3 Total sum : 462 900
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:38
+Mottaker:              Finanstilsynet
+Referansenummer:       41065efb097a
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Nærstående foretak
+
+
+
+1.6 Nærstående foretak
+
+1.6.1 Norsk eller utenlandsk foretak
+Norsk
+
+
+
+1.6.1.1 Organisasjonsnummer (til det nærstående foretaket)
+918 743 383
+
+
+
+1.6.2 Foretaksnavn (til det nærstående foretaket)
+FRENG INVEST AS
+1.6.4 LEI-nummer (til det nærstående foretaket)
+549300BRLVOK5OUTSH50
+
+
+
+1.7 Om primærinnsider
+
+1.7.1 Fullt navn
+Bjørn Isaksen
+
+
+
+1.7.2 Stilling/Rolle
+Chair
+
+
+
+2 Om meldingen
+
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Salg
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 6,3044
+   2.8.2 Aggregert volum : 128
+   2.8.3 Total sum : 806,9632
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:46
+Mottaker:              Finanstilsynet
+Referansenummer:       2de436778d37
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+Jens Martin Jensen
+
+
+
+1.4.4 Stilling/Rolle
+Director
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 4,629
+   2.8.2 Aggregert volum : 100 000
+   2.8.3 Total sum : 462 900
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:32
+Mottaker:              Finanstilsynet
+Referansenummer:       654c589d4cd9
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+LARS-CHRISTIAN SVENSEN
+
+
+
+1.4.4 Stilling/Rolle
+Interim CEO
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Salg
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 6,3044
+   2.8.2 Aggregert volum : 27 500
+   2.8.3 Total sum : 173 371
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 5,589
+   2.8.2 Aggregert volum : 100 000
+   2.8.3 Total sum : 558 900
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:44
+Mottaker:              Finanstilsynet
+Referansenummer:       62ba9b3fb320
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+Mi Hong Yoon
+
+
+
+1.4.4 Stilling/Rolle
+Director
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 5,589
+   2.8.2 Aggregert volum : 25 000
+   2.8.3 Total sum : 139 725
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:51
+Mottaker:              Finanstilsynet
+Referansenummer:       d07bbba649e4
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Nærstående foretak
+
+
+
+1.6 Nærstående foretak
+
+1.6.1 Norsk eller utenlandsk foretak
+Norsk
+
+
+
+1.6.1.1 Organisasjonsnummer (til det nærstående foretaket)
+930 473 472
+
+
+
+1.6.2 Foretaksnavn (til det nærstående foretaket)
+NRP AKSJER AS
+1.6.4 LEI-nummer (til det nærstående foretaket)
+529900GU3Q8ZWVGXHK94
+
+
+
+1.7 Om primærinnsider
+
+1.7.1 Fullt navn
+Christian Ness
+
+
+
+1.7.2 Stilling/Rolle
+Director
+
+
+
+2 Om meldingen
+
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Salg
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 6,3044
+   2.8.2 Aggregert volum : 77 000
+   2.8.3 Total sum : 485 438,8
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:41
+Mottaker:              Finanstilsynet
+Referansenummer:       0d5cadd4398c
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+Patrick Schorn
+
+
+
+1.4.4 Stilling/Rolle
+Director
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 5,589
+   2.8.2 Aggregert volum : 100 000
+   2.8.3 Total sum : 558 900
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            02.11.2026 / 15:27
+Mottaker:              Finanstilsynet
+Referansenummer:       9f39d7441858
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+PETERSEN CHRISTIAN EMIL
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+Ro Sommernes
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+VIDAR HASUND
+
+
+
+1.4.4 Stilling/Rolle
+Contracted CFO
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+2138002THGIF5AGMVR57
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bruton Limited
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Salg
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 6,3044
+   2.8.2 Aggregert volum : 87 650
+   2.8.3 Total sum : 552 580,66
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0013036814
+   2.3.2.1 Utstedernavn : Bruton Limited
+   2.4.1 Transaksjonstype : Avhendelse av aksjeopsjon
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : USD
+   2.8.1 Gjennomsnittlig pris per enhet : 5,589
+   2.8.2 Aggregert volum : 50 000
+   2.8.3 Total sum : 279 450
+   2.9.1 Angi dato : 02.11.2026
+   2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+

@@ -1,0 +1,37 @@
+{
+ "name": "annex-equinor-sale-no-duplicate",
+ "kind": "msg",
+ "description": "Norsk versjon av samme Equinor-handel (685020): dublett på tvers av meldinger.",
+ "messageId": 685021,
+ "message": {
+  "title": "Meldepliktig handel - Equinor ASA",
+  "publishedAt": "2026-10-28T14:34:19.788Z",
+  "issuerName": "Equinor ASA",
+  "isCorrection": false,
+  "bodyFile": "annex-equinor-sale-no-duplicate.body.txt",
+  "attachmentFiles": [
+   "annex-equinor-sale-no-duplicate.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": true,
+   "quantity": 1662,
+   "price": 442.5,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-10-28",
+   "insider_name": "Hilde Møllerstad",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

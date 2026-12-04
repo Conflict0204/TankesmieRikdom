@@ -1,0 +1,37 @@
+{
+ "name": "msg-sats-swapped-price-volume",
+ "kind": "msg",
+ "description": "Filer har byttet pris og volum i skjemaet; bekreftes av meldingsteksten.",
+ "messageId": 686231,
+ "message": {
+  "title": "SATS ASA: Mandatory notification of trade",
+  "publishedAt": "2026-11-11T13:29:05.251Z",
+  "issuerName": "SATS ASA",
+  "isCorrection": false,
+  "bodyFile": "msg-sats-swapped-price-volume.body.txt",
+  "attachmentFiles": [
+   "msg-sats-swapped-price-volume.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "krt",
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": true,
+   "quantity": 309702,
+   "price": 45.3406,
+   "total_amount": 14042074.5012,
+   "currency": "NOK",
+   "trade_date": "2026-11-11",
+   "insider_name": "Torodd Gøystdal",
+   "role_class": "other_exec",
+   "related_entity": "CANELA II AS",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": 311826,
+   "confidence": "medium",
+   "source": "form"
+  }
+ ]
+}

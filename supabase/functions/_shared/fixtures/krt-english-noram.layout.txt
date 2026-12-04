@@ -1,0 +1,120 @@
+The Financial Supervisory Authority of Norway
+KRT-1500 Form for notification of transactions carried out by persons discharging
+managerial responsibilities ("primary insiders") and their closely associated persons
+
+
+Date sent:               09.10.2026 / 14:06
+Receiver:                The Financial Supervisory Authority of Norway
+Reference number:        abbb90df790a
+
+
+
+1 About the reporting
+
+1.1 Are you reporting on behalf of yourself or others?
+On behalf of others
+
+
+
+1.2 Information about the reporter
+
+1.2.1 Reporter's name
+BORGLI SANDER
+
+
+
+1.2.2 Reporter's company name
+NORAM DRILLING AS
+
+
+
+1.3 Information about primary insider / closely associated person
+
+If the transaction is carried out by a closely associated legal entity of a primary insider, tick the option for entity closely associated with a primary insider, not
+primary insider. You will then be able to register information about both the primary insider and the entity closely associated with the primary insider.
+
+
+1.3.1 I report as / on behalf of:
+An entity closely associated with a primary insider
+
+
+
+1.6 Closely associated legal person
+
+1.6.1 Norwegian or foreign legal person
+Norwegian
+
+
+
+1.6.1.1 Organisation number (for the closely associated legal person)
+925 903 078
+
+
+
+1.6.2 Company name (for the closely associated legal person)
+KOFFARDI AS
+1.6.4 LEI number (for the closely associated legal person)
+636700VEV6Q29AMKI768
+
+
+
+1.7 About the primary insider
+
+1.7.1 Name
+Marius Wenneck Rønnevik
+
+
+
+1.7.2 Position/Role
+Director
+
+
+
+2 About the notification
+
+2.1 Is this a new notification or a correction of a previously reported transaction?
+New notification
+
+
+
+2.2 Information about the issuer or the emission allowance market participant
+
+2.2.1 LEI code (for issuer or emission allowance market participant)
+549300YA98I8QIPGWZ72
+
+
+
+2.2.2 Company name (for issuer or emission allowance market participant)
+NorAm Drilling AS
+
+
+
+2.3 The reportable transaction
+
+Description of the financial instrument/type of financial instrument
+
+
+
+
+   2.3.1 Instrument : Share
+   2.3.2 ISIN code : NO0010360019
+   2.3.2.1 Issuer name : You have not entered any information here
+   2.4.1 Transaction type : Purchase
+   2.5.1 Is the transaction linked to the exercise of a share option scheme? : No
+   2.6.1 Currency : NOK
+   2.8.1 Average price per unit : 46,35
+   2.8.2 Aggregated volume : 4 000
+   2.8.3 Total amount : 185 400
+   2.9.1 Specify date : 10/09/2026
+   2.10.1 Trading venue : MERK - Euronext Growth Oslo
+
+
+
+
+If more than one transaction of the same type, financial instrument, day and trading venue has been made, price and volume can be entered for each
+transaction.
+
+
+2.11 Comment
+You have not entered any information here
+

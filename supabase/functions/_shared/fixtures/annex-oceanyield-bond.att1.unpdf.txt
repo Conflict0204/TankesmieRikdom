@@ -1,0 +1,38 @@
+#35221885/1 1 (2)
+OCEAN YIELD AS: MANDATORY NOTIFICATION OF TRADE
+1. Details of the primary insider / person closely associated
+a) Name Kleiver Invest AS
+2. Reason for the notification
+a) Position/status Person closely associated with a person discharging managerial
+responsibilities in Ocean Yield AS
+Kleiver Invest AS is wholly owned by Eirik Eide, CFO of Ocean Yield AS
+b) Initial notification
+/Amendment
+Initial notification
+3. Details of the issuer
+a) Name Ocean Yield AS
+b) LEI 5967007LIEEXZXGLT422
+3.1 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii)
+each type of transaction; (iii) each date; and (iv) each place where transactions have
+been conducted
+a) Description of the
+financial instrument,
+type of instrument and
+identification code
+Bonds, FRN USD 200,000,000 Perpetual Callable Hybrid Bond issue
+OCY14
+ISIN: NO0013759829
+b) Nature of the
+transaction
+Sale
+c) Price(s) and volume(s) Price(s) Volume(s)
+100.00 % USD 1,000,000
+d) Aggregated
+information
+Aggregated volume
+Price
+USD 1,000,000
+100.00%
+e) Date of the transaction 2026-11-17
+#35221885/1 2 (2)
+f) Place of the transaction Euronext Oslo Børs (XOSL)

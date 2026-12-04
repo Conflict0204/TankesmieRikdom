@@ -15,4 +15,7 @@ otp_expiry = 3600
 verify_jwt = false
 
 [functions.ingest-newsweb]
-verify_jwt = false   # beskyttes av INGEST_SECRET i stedet; kalles av pg_cron
+verify_jwt = false   # beskyttes av x-ingest-secret (RPC check_ingest_secret); kalles av pg_cron
+
+[functions.fetch-prices]
+verify_jwt = false   # beskyttes av x-ingest-secret (RPC check_ingest_secret); kalles av pg_cron

@@ -1,0 +1,25 @@
+{
+ "name": "krt-english-noram",
+ "kind": "krt",
+ "description": "Engelsk variant; datoformat mm/dd/yyyy.",
+ "messageId": 683892,
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 4000,
+   "price": 46.35,
+   "total_amount": 185400,
+   "currency": "NOK",
+   "trade_date": "2026-10-09",
+   "insider_name": "Marius Wenneck Rønnevik",
+   "role_class": "board",
+   "related_entity": "KOFFARDI AS",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

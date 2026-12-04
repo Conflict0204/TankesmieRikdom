@@ -1,0 +1,100 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+
+
+Dato sendt:            03.12.2026 / 13:52
+Mottaker:              Finanstilsynet
+Referansenummer:       dd0ed6bb1921
+
+
+
+1 Om rapporteringen
+
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+
+
+
+1.2 Informasjon om rapportør
+
+1.2.1 Rapportøres Navn
+GISKE LEIF ARNE
+
+
+
+1.2.2 Rapportøres Foretaksnavn
+HOFSETH BIOCARE ASA
+
+
+
+1.3 Informasjon om primærinnsider / nærstående
+
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+
+
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+
+
+
+1.4 Om primærinnsider
+
+1.4.2 Fullt navn
+AMY BENNETT NOVOGRATZ
+
+
+
+1.4.4 Stilling/Rolle
+Board Member
+
+
+
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+
+
+
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXGGEO44
+
+
+
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Hofseth Biocare ASA
+
+
+
+2.3 Den meldepliktige transaksjonen
+
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+
+
+
+
+   2.3.1 Instrument : Aksje
+   2.3.2 ISIN-kode : NO0010598683
+   2.3.2.1 Utstedernavn : Hofseth Biocare ASA
+   2.4.1 Transaksjonstype : Annen transaksjonstype
+   2.4.2 Beskrivelse av transaksjonstype : Overføring av aksjer til mottaker i henhold til forpliktelse i ansettelsesavtale
+   2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+   2.6.1 Valuta : NOK
+   2.8.1 Gjennomsnittlig pris per enhet : 0,01
+   2.8.2 Aggregert volum : 37 500
+   2.8.3 Total sum : 375
+   2.9.1 Angi dato : 03.12.2026
+   2.10.1 Handelsplass : XOSL - Oslo Børs
+
+
+
+
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+
+
+2.11 Kommentar
+Du har ikke lagt inn informasjon her
+

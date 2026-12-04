@@ -1,0 +1,25 @@
+{
+ "name": "krt-other-tingsinnskudd",
+ "kind": "krt",
+ "description": "Annen transaksjonstype (tingsinnskudd).",
+ "messageId": 685258,
+ "expect": [
+  {
+   "trade_type": "other",
+   "is_open_market": false,
+   "quantity": 11955,
+   "price": 263,
+   "total_amount": 3144165,
+   "currency": "NOK",
+   "trade_date": "2026-10-30",
+   "insider_name": "OLSEN THOMAS FREDRIK",
+   "role_class": "other",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

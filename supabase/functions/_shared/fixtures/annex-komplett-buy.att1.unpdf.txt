@@ -1,0 +1,26 @@
+Attachment:
+1 Details of the person discharging managerial responsibilities/person closely associated
+a) Name Ingrid Haugen Fougner
+2 Reason for the notification
+a) Position/status Board member at Komplett ASA.
+b) Initial notification/Amendment Initial notification.
+3 Details of issuer
+a) Name Komplett ASA.
+b) LEI 254900PS6TE65C9V4D71
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii) each type of transaction; (iii) each date;
+and (iv) each place where transactions have been conducted
+a) Description of the financial
+instrument, type of instrument
+Identification code
+Share.
+NO0011016040
+b) Nature of the transaction Purchase.
+c) Price(s) and volume(s) Price(s) Volume(s)
+NOK: 6.20 per share 16 400
+d) Aggregated information
+— Aggregated volume
+— Price
+16 400
+NOK: 6.20
+e) Date of the transaction 22 October 2026.
+f) Place of the transaction XOSL – Oslo Stock Exchange.

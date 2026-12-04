@@ -1,0 +1,25 @@
+{
+ "name": "krt-transfer-employment",
+ "kind": "krt",
+ "description": "Annen transaksjonstype: overføring av aksjer iht. ansettelsesavtale.",
+ "messageId": 688145,
+ "expect": [
+  {
+   "trade_type": "other",
+   "is_open_market": false,
+   "quantity": 37500,
+   "price": 0.01,
+   "total_amount": 375,
+   "currency": "NOK",
+   "trade_date": "2026-12-03",
+   "insider_name": "AMY BENNETT NOVOGRATZ",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

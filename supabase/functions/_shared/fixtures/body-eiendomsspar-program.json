@@ -1,0 +1,17 @@
+{
+ "name": "body-eiendomsspar-program",
+ "kind": "msg",
+ "description": "Ansattes aksjeprogram i tekst: ikke åpen markedshandel.",
+ "messageId": 687828,
+ "message": {
+  "title": "Eiendomsspar - Meldepliktig handel",
+  "publishedAt": "2026-11-30T18:28:22.152Z",
+  "issuerName": "Eiendomsspar AS",
+  "isCorrection": false,
+  "bodyFile": "body-eiendomsspar-program.body.txt",
+  "attachmentFiles": []
+ },
+ "expectStatus": "no_trades",
+ "expectUsed": "none",
+ "expect": []
+}

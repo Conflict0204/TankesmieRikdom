@@ -1,0 +1,25 @@
+{
+ "name": "krt-masoval-sell",
+ "kind": "krt",
+ "description": "Salg via nærstående foretak, MERK.",
+ "messageId": 688211,
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": true,
+   "quantity": 6150,
+   "price": 38.644,
+   "total_amount": 237660.6,
+   "currency": "NOK",
+   "trade_date": "2026-12-04",
+   "insider_name": "LOE OLA",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

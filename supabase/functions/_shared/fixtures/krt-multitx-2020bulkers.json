@@ -1,0 +1,42 @@
+{
+ "name": "krt-multitx-2020bulkers",
+ "kind": "krt",
+ "description": "To transaksjoner i ett skjema; salg, én utenfor handelsplass.",
+ "messageId": 687681,
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": true,
+   "quantity": 45000,
+   "price": 31.5924,
+   "total_amount": 1421658,
+   "currency": "NOK",
+   "trade_date": "2026-11-27",
+   "insider_name": "VIDAR HASUND",
+   "role_class": "cfo",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  },
+  {
+   "trade_type": "sell",
+   "is_open_market": false,
+   "quantity": 19100,
+   "price": 3.18,
+   "total_amount": 60738,
+   "currency": "NOK",
+   "trade_date": "2026-11-27",
+   "insider_name": "VIDAR HASUND",
+   "role_class": "cfo",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

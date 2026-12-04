@@ -1,0 +1,49 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 16.10.2026 / 15:52
+Mottaker: Finanstilsynet
+Referansenummer: 6dab6fa740d1
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av meg selv
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+HOEN STEINAR BREIDSVOLL
+1.2.2 Rapportøres Foretaksnavn
+SPECTER INVEST AS
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+HOEN STEINAR BREIDSVOLL
+1.4.4 Stilling/Rolle
+Observatør til Styret i Techstep ASA
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXIJ9474
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Techstep ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0012916131
+2.3.2.1 Utstedernavn : Techstep ASA
+2.4.1 Transaksjonstype : Tegning
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 1
+2.8.2 Aggregert volum : 2 000 000
+2.8.3 Total sum : 2 000 000
+2.9.1 Angi dato : 16.10.2026
+2.10.1 Handelsplass : XOSL - Oslo Børs
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Tegningen er gjort på vegne av Specter invest AS sine 1.850.305 tildelte tegnings retter. Selskapet har tegnet for totalt 2.000.000 aksjer som
+er en overtegning av 149.695 aksjer. Total summen blir på 2 millioner kroner om selskapet får alt den har tegnet for.

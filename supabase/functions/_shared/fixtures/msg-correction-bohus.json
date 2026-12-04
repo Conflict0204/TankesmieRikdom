@@ -1,0 +1,38 @@
+{
+ "name": "msg-correction-bohus",
+ "kind": "msg",
+ "description": "Korrigeringsmelding med fullt skjema.",
+ "messageId": 687113,
+ "message": {
+  "title": "Correction: Bohus ASA - Mandatory notification of trade",
+  "publishedAt": "2026-11-20T21:03:22.272Z",
+  "issuerName": "Bohus ASA",
+  "isCorrection": true,
+  "bodyFile": "msg-correction-bohus.body.txt",
+  "attachmentFiles": [
+   "msg-correction-bohus.att1.unpdf.txt",
+   "msg-correction-bohus.att2.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "krt",
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 4183,
+   "price": 39,
+   "total_amount": 163137,
+   "currency": "NOK",
+   "trade_date": "2026-11-20",
+   "insider_name": "John Müller Thomasgaard",
+   "role_class": "ceo",
+   "related_entity": "HALINUS AS",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": 747880,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

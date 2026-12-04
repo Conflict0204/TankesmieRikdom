@@ -1,79 +1,40 @@
 # InnsideRadar (TankesmieRikdom)
 
-Privat nettportal for innsidehandler fra Oslo Børs NewsWeb. Kun for to godkjente brukere.
+Privat nettportal for innsidehandler (meldepliktig handel for primærinnsidere) fra Oslo Børs NewsWeb. Kun for godkjente e-poster (`allowed_emails`). Dette er et analyseverktøy, ikke finansiell rådgivning; all faktisk handel gjøres manuelt.
 
+## Arkitektur
 ```
-supabase/
-  migrations/            databaseskjema + RLS
-  functions/newsweb-rss  uoffisiell RSS-feed (valgfri, til feed-lesere)
-  functions/ingest-newsweb  henter nye meldinger → Postgres (kalles av pg_cron)
-  cron.sql.example       oppsett av tidsstyring (kjøres manuelt i SQL Editor)
-web/                     Vite + React + TypeScript (hostes på Vercel/Netlify)
+NewsWeb (api3.oslo.oslobors.no)            Yahoo Finance chart-API (uoffisiell, privat bruk)
+        │  pg_cron hvert 10. min                 │  pg_cron hverdager 17:30 og 18:30 UTC
+        ▼                                        ▼
+Edge Function ingest-newsweb  ──►  Postgres  ◄── Edge Function fetch-prices
+  (liste, tekst, KRT-1500-PDF → parser)   │
+                                          │  views: trade_signals, trade_performance, issuer_signal_summary
+                                          ▼
+                      Vite + React (Vercel) ── Supabase Auth (e-postlenke) + RLS
 ```
+- `supabase/migrations/` skjema, RLS, cron og Vault-hemmelighet (`ingest_secret` genereres i databasen og skrives aldri ut).
+- `supabase/functions/_shared/parse.ts` deterministisk parser for KRT-1500-skjema (PDF), MAR-vedlegg og meldingstekst. Tester: `deno test --allow-read supabase/functions/_shared/parse.test.ts` (eller Node 22: `node --experimental-strip-types --test`).
+- `supabase/functions/newsweb-rss` valgfri RSS 2.0-feed (beskyttet med `FEED_TOKEN`).
+- `supabase/tests/run_signals_test.sh` SQL-tester for signalmodellen (krever lokal Postgres).
+- `docs/contract.md` datakontrakt mellom database og frontend. `web/` frontend.
 
-Dataene kommer fra NewsWebs åpne, udokumenterte JSON-API. Det kan endre seg uten varsel.
-Kjøp/salg i appen er en **gjetning** fra meldingstekst – les alltid selve meldingen.
-
-## Oppsett – steg for steg
-
-### 1. Verktøy (Mac)
+## Deploy
 ```bash
-brew install supabase/tap/supabase     # Supabase CLI
-supabase --version
+./scripts/deploy.sh        # db push, tre Edge Functions, FEED_TOKEN, git push
 ```
-Deno trengs ikke lokalt for deploy.
-
-### 2. Git → GitHub
-```bash
-cd ~/Dev/120-Privat/009-Aksjer
-git remote -v                          # skal vise origin → Conflict0204/TankesmieRikdom
-git push -u origin main
-```
-
-### 3. Supabase-prosjekt
-1. Opprett prosjekt «TankesmieRikdom» på supabase.com (gratis plan holder til å begynne med; velg region nær Norge, f.eks. EU Frankfurt/Stockholm).
-2. `supabase login` og deretter `supabase link --project-ref <PROSJEKT-REF>` (ref står i dashboard-URL-en).
-3. `supabase db push` – oppretter tabeller og policyer.
-4. Auth → Providers → Email: skru **av** «Allow new users to sign up» (gjøres også av `config.toml` lokalt, men sjekk i dashboardet).
-5. Auth → Users → **Add user / Invite**: opprett `ken.hellerud@pm.me`. (Uten opprettet bruker får ingen kode, fordi selvregistrering er av.) Når person 2 er klar: opprett bruker her **og** `insert into allowed_emails ...` (se kommentar i migrasjonen).
-6. Auth → URL Configuration: sett Site URL til Vercel-adressen når den finnes (og behold `http://localhost:5173`).
-7. E-postmalen: standardmalen (uten egen SMTP) sender en **innloggingslenke**, ikke kode – det er greit, appen bruker lenken. Lenken sender deg til *Site URL*, så sett Site URL (og legg til `http://localhost:5173` under Redirect URLs) i Auth → URL Configuration.
-   Innebygd e-posttjeneste har lav sendegrense og leverer bare til medlemmer av Supabase-organisasjonen din. Sett opp egen SMTP (f.eks. Resend/Brevo) når person 2 skal inn.
-
-### 4. Deploy funksjoner
-```bash
-supabase secrets set INGEST_SECRET=$(openssl rand -hex 24)   # noter verdien, trengs i steg 5
-supabase functions deploy ingest-newsweb --no-verify-jwt
-supabase functions deploy newsweb-rss --no-verify-jwt        # valgfri
-supabase secrets set FEED_TOKEN=$(openssl rand -hex 24)      # valgfri, beskytter RSS
-```
-Første fylling av data (backfill), bytt `<REF>` og `<INGEST_SECRET>`:
-```bash
-curl -H "x-ingest-secret: <INGEST_SECRET>" "https://<REF>.supabase.co/functions/v1/ingest-newsweb?days=30"
-```
-
-### 5. Tidsstyring
-Åpne `supabase/cron.sql.example`, bytt placeholder-verdiene og kjør i SQL Editor. Ikke commit den med ekte hemmelighet.
-
-### 6. Frontend lokalt
-```bash
-cd web
-cp .env.example .env.local     # fyll inn URL og anon-nøkkel (Project Settings → API)
-npm install
-npm run dev                    # http://localhost:5173
-```
-
-### 7. Hosting (Vercel, gratis Hobby – privat bruk)
-1. Opprett konto på vercel.com med GitHub-innlogging.
-2. Add New → Project → velg `TankesmieRikdom`. **Root Directory: `web`**. Framework: Vite.
-3. Environment Variables: `VITE_SUPABASE_URL` og `VITE_SUPABASE_ANON_KEY`.
-4. Deploy. Hver push til `main` bygger automatisk.
-5. Legg Vercel-adressen inn i Supabase Auth → URL Configuration.
+Deretter (nettleser): Supabase Auth → URL Configuration (Site URL = Vercel-adressen), opprett bruker, Vercel-prosjekt med Root Directory `web` og miljøvariablene `VITE_SUPABASE_URL` og `VITE_SUPABASE_ANON_KEY`.
+Første backfill: kall `ingest-newsweb?days=60&reparse=1` gjentatte ganger til `remaining` er 0 (header `x-ingest-secret` hentes fra Vault i SQL Editor via `net.http_post`).
+Legg til person nr. 2: opprett bruker i Auth → Users og `insert into allowed_emails values ('<epost med små bokstaver>')`. Innebygd Supabase-e-post leverer bare til org-medlemmer; sett opp egen SMTP (f.eks. Resend) først.
 
 ## Sikkerhet
-- `service_role`-nøkkel brukes aldri i `web/` og committes aldri.
-- All dataaksess i nettleseren går via RLS: kun e-poster i `allowed_emails` ser data.
-- `ingest-newsweb` krever `x-ingest-secret`.
+- Nettleseren bruker kun anon-nøkkel; all lesing går via RLS (`is_allowed()`). `service_role` brukes aldri i `web/`.
+- Edge Functions som kalles av cron krever `x-ingest-secret`, verifisert mot Vault via RPC.
+- Ingen hemmeligheter i repoet. Lokal `Development Environment Configuration.txt` er ignorert.
 
-## Videre
-Parsing av faktisk handel (kjøp/salg, antall, kurs) fra meldingstekst/vedlegg, kursdata, varsling (e-post/Telegram), backtesting.
+## Kjente begrensninger
+- NewsWebs JSON-API er åpent men udokumentert; kan endres uten varsel.
+- Kurser fra Yahoo er uoffisielle (ca. 93 % av selskapene har dekning), uten utbytte/splitt-justering. Kun privat bruk.
+- Parser: «kjøp/salg» og «ordinært markedskjøp» er parsing av skjema/tekst med confidence-merking; les alltid originalmeldingen (lenke i appen). Tabell-PDF-er og noen skjema-maler parses ikke.
+- Signalmodellen (maks 100, ≥60 fremheves) er en hypotese, ikke validert, og ikke en kjøpsanbefaling. Utenlandsk valuta konverteres ikke (NOK-kriterier gir «ukjent»).
+- Ikke bygget: backtest, virtuell portefølje, Telegram/e-postvarsling.

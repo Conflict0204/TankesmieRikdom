@@ -1,0 +1,49 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 30.10.2026 / 16:50
+Mottaker: Finanstilsynet
+Referansenummer: 4df9354e2e92
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av meg selv
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+OLSEN THOMAS FREDRIK
+1.2.2 Rapportøres Foretaksnavn
+Du har ikke lagt inn informasjon her
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+OLSEN THOMAS FREDRIK
+1.4.4 Stilling/Rolle
+Advisor
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+213800HOQE1B34SUA323
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+Bonheur ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003110603
+2.3.2.1 Utstedernavn : Bonheur ASA
+2.4.1 Transaksjonstype : Annen transaksjonstype
+2.4.2 Beskrivelse av transaksjonstype : Tingsinnskudd
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 263
+2.8.2 Aggregert volum : 11 955
+2.8.3 Total sum : 3 144 165
+2.9.1 Angi dato : 30.10.2026
+2.10.1 Handelsplass : XOSL - Oslo Børs
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Du har ikke lagt inn informasjon her

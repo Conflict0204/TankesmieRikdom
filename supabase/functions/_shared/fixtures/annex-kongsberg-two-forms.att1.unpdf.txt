@@ -1,0 +1,72 @@
+Page 1 of 2
+KONGSBERG: REPORTING OF TRANSACTIONS MADE BY PERSONS DISCHARGING MANAGERIAL
+RESPONSIBILITIES AND PERSONS CLOSELY ASSOCIATED WITH THEM IN KONGSBERG GRUPPEN’S SHARES
+Pursuant to the Market Abuse Regulation article 19, Kongsberg Gruppen ASA (the “Company”), shall hereby
+notify receipt of information of the following transactions made by persons discharging managerial
+responsibilities in the Company and persons closely associated with them in the Company’s shares and other
+financial instruments linked thereto.
+1 Details of the Reporting Person and their Closely Associated Persons
+a) Name Thor Bærhaugen
+2 Reason for the notification
+a) Position/status Employee-elected deputy member of the Board of
+Directors
+b) Initial notification /Amendment Initial notification
+3 Details of the issuer, emission allowance market participant, auction platform,
+auctioneer or auction monitor
+a) Name Kongsberg Gruppen ASA
+b) LEI 5967007LIEEXZXJ9HK73
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii)
+each type of transaction; (iii) each date; and (iv) each place where transactions have
+been conducted
+a) Description of the financial
+instrument, type of instrument and
+identification code
+Share
+ISIN NO0013536151 - STOCK
+b) Nature of the transaction Purchase
+c) Price(s) and volume(s) Price(s) in
+NOK
+Volume(s)
+332,00 600
+d) Aggregated information
+- Aggregated volume
+- Price
+600 shares
+332,00
+e) Date of the transaction 2026-10-29; 09:03: UTC time
+f) Place of the transaction Oslo Stock Exchange
+Page 2 of 2
+KONGSBERG: REPORTING OF TRANSACTIONS MADE BY PERSONS DISCHARGING MANAGERIAL
+RESPONSIBILITIES AND PERSONS CLOSELY ASSOCIATED WITH THEM IN KONGSBERG GRUPPEN’S SHARES
+Pursuant to the Market Abuse Regulation article 19, Kongsberg Gruppen ASA (the “Company”), shall hereby
+notify receipt of information of the following transactions made by persons discharging managerial
+responsibilities in the Company and persons closely associated with them in the Company’s shares and other
+financial instruments linked thereto.
+1 Details of the Reporting Person and their Closely Associated Persons
+a) Name Anne Christine Kaupang
+2 Reason for the notification
+a) Position/status Related parties to Thor Bærhaugen, Employee-elected
+deputy member of the Board of Directors
+b) Initial notification /Amendment Initial notification
+3 Details of the issuer, emission allowance market participant, auction platform,
+auctioneer or auction monitor
+a) Name Kongsberg Gruppen ASA
+b) LEI 5967007LIEEXZXJ9HK73
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii)
+each type of transaction; (iii) each date; and (iv) each place where transactions have
+been conducted
+a) Description of the financial
+instrument, type of instrument and
+identification code
+Share
+ISIN NO0013536151 - STOCK
+b) Nature of the transaction Purchase
+c) Price(s) and volume(s) Price(s) in NOK Volume(s)
+331,00 29
+d) Aggregated information
+• Aggregated volume
+• Price
+29 shares
+331,00
+e) Date of the transaction 2026-10-29; 09:23: UTC time
+f) Place of the transaction Oslo Stock Exchange

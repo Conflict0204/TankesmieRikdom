@@ -1,0 +1,54 @@
+1
+1 Details of the person discharging managerial responsibilities/person closely associated
+a) Name Viveka Ekberg
+2 Reason for the notification
+a) Position/status Board member
+b) Initial
+notification/Amendment
+Initial notification
+3 Details of issuer
+a) Name AutoStore Holdings Ltd.
+b) LEI 549300KYN3M0LSM5A413
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii) each type of transaction;
+(iii) each date; and (iv) each place where transactions have been conducted
+a) Description of the financial
+instrument, type of
+instrument and identification
+code
+Shares in AutoStore Holdings Ltd. with ISIN BMG0670A1099.
+b) Nature of the transaction Sale of shares
+c) Price(s) and volume(s) Price(s) Volume(s)
+NOK 16.16 44,687
+d) Aggregated information
+— Aggregated volume
+— Price
+Sale of a total of 44,687 shares with a total price of NOK 722,141.92.
+e) Date of the transaction 2026-11-13
+f) Place of the transaction XOSL – Euronext Oslo Børs
+2
+1 Details of the person discharging managerial responsibilities/person closely associated
+a) Name Viveka Ekberg
+2 Reason for the notification
+a) Position/status Board member
+b) Initial
+notification/Amendment
+Initial notification
+3 Details of issuer
+a) Name AutoStore Holdings Ltd.
+b) LEI 549300KYN3M0LSM5A413
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii) each type of transaction;
+(iii) each date; and (iv) each place where transactions have been conducted
+a) Description of the financial
+instrument, type of
+instrument and identification
+code
+Shares in AutoStore Holdings Ltd. with ISIN BMG0670A1099.
+b) Nature of the transaction Purchase of shares
+c) Price(s) and volume(s) Price(s) Volume(s)
+NOK 16.19 44,687
+d) Aggregated information
+— Aggregated volume
+— Price
+Purchase of a total of 44,687 shares with a total price of NOK 723,482.53.
+e) Date of the transaction 2026-11-13
+f) Place of the transaction XOSL – Euronext Oslo Børs

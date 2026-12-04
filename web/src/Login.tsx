@@ -39,7 +39,7 @@ export default function Login() {
       <p className="muted">Privat tilgang. Logg inn med godkjent e-post – du får en engangslenke.</p>
       {!sent ? (
         <form onSubmit={sendLink} className="row">
-          <input type="email" required placeholder="E-post" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" />
+          <input type="email" required aria-label="E-post" placeholder="E-post" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" />
           <button className="primary" disabled={busy}>Send innloggingslenke</button>
         </form>
       ) : (
@@ -48,7 +48,7 @@ export default function Login() {
           <details>
             <summary className="muted">Fikk du en kode i stedet?</summary>
             <form onSubmit={verify} className="row" style={{ marginTop: 8 }}>
-              <input inputMode="numeric" autoComplete="one-time-code" required placeholder="Kode fra e-post" value={code} onChange={(e) => setCode(e.target.value)} />
+              <input inputMode="numeric" aria-label="Kode fra e-post" autoComplete="one-time-code" required placeholder="Kode fra e-post" value={code} onChange={(e) => setCode(e.target.value)} />
               <button disabled={busy}>Logg inn</button>
             </form>
           </details>

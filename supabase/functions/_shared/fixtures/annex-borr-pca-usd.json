@@ -1,0 +1,37 @@
+{
+ "name": "annex-borr-pca-usd",
+ "kind": "msg",
+ "description": "Nærstående foretak, USD, NYSE.",
+ "messageId": 683610,
+ "message": {
+  "title": "Borr Drilling Limited - Notification of PDMR Transaction",
+  "publishedAt": "2026-10-06T05:10:00.000Z",
+  "issuerName": "Borr Drilling Limited",
+  "isCorrection": false,
+  "bodyFile": "annex-borr-pca-usd.body.txt",
+  "attachmentFiles": [
+   "annex-borr-pca-usd.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 1500000,
+   "price": 4.1314,
+   "total_amount": null,
+   "currency": "USD",
+   "trade_date": "2026-10-05",
+   "insider_name": "Tor Olav Trøim",
+   "role_class": "board",
+   "related_entity": "Drew Holdings Ltd",
+   "is_closely_associated": true,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

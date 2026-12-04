@@ -1,0 +1,17 @@
+{
+ "name": "body-atea-no-trade",
+ "kind": "msg",
+ "description": "Opsjonsutøvelse i ansattprogram: ingen tydelig handel.",
+ "messageId": 684744,
+ "message": {
+  "title": "Mandatory notification of trade",
+  "publishedAt": "2026-10-23T15:00:15.436Z",
+  "issuerName": "Atea ASA",
+  "isCorrection": false,
+  "bodyFile": "body-atea-no-trade.body.txt",
+  "attachmentFiles": []
+ },
+ "expectStatus": "no_trades",
+ "expectUsed": "none",
+ "expect": []
+}

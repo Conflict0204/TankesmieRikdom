@@ -1,0 +1,37 @@
+{
+ "name": "annex-oceanyield-bond",
+ "kind": "msg",
+ "description": "Obligasjon, pris i prosent: ikke åpen markedshandel.",
+ "messageId": 686736,
+ "message": {
+  "title": "Mandatory notification of trade",
+  "publishedAt": "2026-11-17T14:16:47.698Z",
+  "issuerName": "Ocean Yield AS",
+  "isCorrection": false,
+  "bodyFile": "annex-oceanyield-bond.body.txt",
+  "attachmentFiles": [
+   "annex-oceanyield-bond.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": false,
+   "quantity": 1000000,
+   "price": null,
+   "total_amount": null,
+   "currency": "USD",
+   "trade_date": "2026-11-17",
+   "insider_name": "Eirik Eide",
+   "role_class": "cfo",
+   "related_entity": "Kleiver Invest AS",
+   "is_closely_associated": true,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "low",
+   "source": "form"
+  }
+ ]
+}

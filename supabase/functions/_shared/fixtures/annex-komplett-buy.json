@@ -1,0 +1,37 @@
+{
+ "name": "annex-komplett-buy",
+ "kind": "msg",
+ "description": "MAR-vedlegg, kjøp, punktum som desimaltegn.",
+ "messageId": 684664,
+ "message": {
+  "title": "Komplett ASA: Mandatory notification of trade - primary insiders",
+  "publishedAt": "2026-10-22T19:11:51.021Z",
+  "issuerName": "Komplett ASA",
+  "isCorrection": false,
+  "bodyFile": "annex-komplett-buy.body.txt",
+  "attachmentFiles": [
+   "annex-komplett-buy.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": true,
+   "quantity": 16400,
+   "price": 6.2,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-10-22",
+   "insider_name": "Ingrid Haugen Fougner",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": 31400,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

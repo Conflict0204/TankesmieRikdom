@@ -1,0 +1,288 @@
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:09
+Mottaker: Finanstilsynet
+Referansenummer: 6c1b4ae6d0f0
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+AMUND TØFTUM
+1.4.4 Stilling/Rolle
+Konsernsjef
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 1 831
+2.8.3 Total sum : 275 126,06
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:24
+Mottaker: Finanstilsynet
+Referansenummer: c2fa1ec9056e
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+BÅRD KONRAD FRYDENLUND
+1.4.4 Stilling/Rolle
+Konserndirektør
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 1 465
+2.8.3 Total sum : 220 130,9
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:27
+Mottaker: Finanstilsynet
+Referansenummer: 89fa1fe472ff
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+LARS MYHRE HJELMESET
+1.4.4 Stilling/Rolle
+Konserndirektør
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 1 831
+2.8.3 Total sum : 275 126,06
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:38
+Mottaker: Finanstilsynet
+Referansenummer: cad33e17ea92
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+EIRIK WRAAL
+1.4.4 Stilling/Rolle
+Konserndirektør
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 1 831
+2.8.3 Total sum : 275 126,06
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:13
+Mottaker: Finanstilsynet
+Referansenummer: 145418f1fe4b
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+ANNY ØEN
+1.4.4 Stilling/Rolle
+Finansdirektør
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 1 831
+2.8.3 Total sum : 275 126,06
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte
+Finanstilsynet
+KRT-1500 Skjema for melding om transaksjoner utført av personer med ledelsesansvar
+(«primærinnsidere») og deres nærstående
+Dato sendt: 08.10.2026 / 15:41
+Mottaker: Finanstilsynet
+Referansenummer: 16ed1922d1f8
+1 Om rapporteringen
+1.1 Rapporterer du på vegne av deg selv eller andre?
+På vegne av andre
+1.2 Informasjon om rapportør
+1.2.1 Rapportøres Navn
+PAULSEN LARS CHRISTIAN
+1.2.2 Rapportøres Foretaksnavn
+AF Gruppen ASA
+1.3 Informasjon om primærinnsider / nærstående
+Dersom transaksjonen er gjennomført av primærinnsiders nærstående foretak, skal du krysse av for primærinnsiders nærstående foretak – ikke for
+primærinnsider. Da får du mulighet til å registrere informasjon om primærinnsideren og det nærstående foretaket til primærinnsideren.
+1.3.1 Jeg rapporterer som / på vegne av:
+Primærinnsider
+1.4 Om primærinnsider
+1.4.2 Fullt navn
+GEIR FLÅTA
+1.4.4 Stilling/Rolle
+Konserndirektør
+2 Om meldingen
+2.1 Er dette en ny melding eller korrigering av tidligere meldt transaksjon?
+Ny melding
+2.2 Informasjon om utstederen eller deltakeren på utslippskvotemarkedet
+2.2.1 Lei-kode (til utsteder eller deltaker på utslippskvotemarked)
+5967007LIEEXZXFU1405
+2.2.2 Foretaksnavn (til utsteder eller deltaker på utslippskvotemarked)
+AF Gruppen ASA
+2.3 Den meldepliktige transaksjonen
+Beskrivelse av det finansielle instrumentet/type finansielt instrument
+2.3.1 Instrument : Aksje
+2.3.2 ISIN-kode : NO0003078107
+2.3.2.1 Utstedernavn : AF Gruppen ASA
+2.4.1 Transaksjonstype : Kjøp
+2.5.1 Er transaksjonen knyttet til utøvelse av et aksjeopsjonsprogram? : Nei
+2.6.1 Valuta : NOK
+2.8.1 Gjennomsnittlig pris per enhet : 150,26
+2.8.2 Aggregert volum : 220
+2.8.3 Total sum : 33 057,2
+2.9.1 Angi dato : 08.10.2026
+2.10.1 Handelsplass : XOFF - Utenfor en handelsplass
+Dersom det er foretatt mer enn én transaksjon av samme type, finansielle instrument, dag og handelsplass, så kan pris og volum angis for hver transaksjon.
+2.11 Kommentar
+Aksjeprogram for ansatte

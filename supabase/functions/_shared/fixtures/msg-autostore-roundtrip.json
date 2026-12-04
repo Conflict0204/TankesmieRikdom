@@ -1,0 +1,54 @@
+{
+ "name": "msg-autostore-roundtrip",
+ "kind": "msg",
+ "description": "Kjøp og salg av samme antall samme dag: netto null, ikke åpen markedshandel.",
+ "messageId": 686501,
+ "message": {
+  "title": "AutoStore Holdings Ltd. - Mandatory notification of trade by primary insider",
+  "publishedAt": "2026-11-13T13:52:56.428Z",
+  "issuerName": "AutoStore Holdings Ltd.",
+  "isCorrection": false,
+  "bodyFile": "msg-autostore-roundtrip.body.txt",
+  "attachmentFiles": [
+   "msg-autostore-roundtrip.att1.unpdf.txt"
+  ]
+ },
+ "expectStatus": "parsed",
+ "expectUsed": "annex",
+ "expect": [
+  {
+   "trade_type": "sell",
+   "is_open_market": false,
+   "quantity": 44687,
+   "price": 16.16,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-11-13",
+   "insider_name": "Viveka Ekberg",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "medium",
+   "source": "form"
+  },
+  {
+   "trade_type": "buy",
+   "is_open_market": false,
+   "quantity": 44687,
+   "price": 16.19,
+   "total_amount": null,
+   "currency": "NOK",
+   "trade_date": "2026-11-13",
+   "insider_name": "Viveka Ekberg",
+   "role_class": "board",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": null,
+   "holdings_after": null,
+   "confidence": "medium",
+   "source": "form"
+  }
+ ]
+}

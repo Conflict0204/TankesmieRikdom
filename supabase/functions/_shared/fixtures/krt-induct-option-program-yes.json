@@ -1,0 +1,25 @@
+{
+ "name": "krt-induct-option-program-yes",
+ "kind": "krt",
+ "description": "Skjema sier opsjonsprogram=Ja på et vanlig kjøp: is_open_market skal være false (kjent falsk negativ).",
+ "messageId": 688226,
+ "expect": [
+  {
+   "trade_type": "buy",
+   "is_open_market": false,
+   "quantity": 45935,
+   "price": 0.445,
+   "total_amount": 20361.4,
+   "currency": "NOK",
+   "trade_date": "2026-12-04",
+   "insider_name": "Jan Ragnar Herud",
+   "role_class": "board",
+   "related_entity": "JARAH INVEST AS",
+   "is_closely_associated": true,
+   "option_program": true,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "krt-subscription",
+ "kind": "krt",
+ "description": "Tegning.",
+ "messageId": 684356,
+ "expect": [
+  {
+   "trade_type": "subscription",
+   "is_open_market": false,
+   "quantity": 2000000,
+   "price": 1,
+   "total_amount": 2000000,
+   "currency": "NOK",
+   "trade_date": "2026-10-16",
+   "insider_name": "HOEN STEINAR BREIDSVOLL",
+   "role_class": "other",
+   "related_entity": null,
+   "is_closely_associated": false,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}

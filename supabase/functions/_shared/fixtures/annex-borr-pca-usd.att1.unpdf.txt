@@ -1,0 +1,26 @@
+1 Details of the person discharging managerial responsibilities/person closely associated
+a) Name Drew Holdings Ltd.
+2 Reason for the notification
+a) Position/status Close associate of director Tor Olav Trøim
+b) Initial notification/Amendment Initial notification
+3 Details of issuer
+a) Name Borr Drilling Limited
+b) LEI 213800J2JPCTXLHQ5R78
+4 Details of the transaction(s): section to be repeated for (i) each type of instrument; (ii) each type of
+transaction; (iii) each date; and (iv) each place where transactions have been conducted
+a)
+Description of the financial instrument, type of
+instrument
+Identification code
+Common shares in Borr Drilling Limited (ISIN:
+BMG1466R1732)
+b) Nature of the transaction Purchase
+c) Price(s) and volume(s) Price(s) Volume(s)
+USD 4.1314 1,500,000
+d)
+Aggregated information
+• Aggregated volume
+• Price
+1,500,000 common shares for a total of USD 6,197,100
+e) Date of the transaction 5 October 2026
+f) Place of the transaction New York Stock Exchange (XNYS)

@@ -1,0 +1,25 @@
+{
+ "name": "krt-lending",
+ "kind": "krt",
+ "description": "Utlån.",
+ "messageId": 687871,
+ "expect": [
+  {
+   "trade_type": "other",
+   "is_open_market": false,
+   "quantity": 30000000,
+   "price": 0,
+   "total_amount": 0,
+   "currency": "NOK",
+   "trade_date": "2026-11-27",
+   "insider_name": "Bjørn Kjos",
+   "role_class": "board",
+   "related_entity": "OBSERVATORIET INVEST AS",
+   "is_closely_associated": true,
+   "option_program": false,
+   "holdings_after": null,
+   "confidence": "high",
+   "source": "form"
+  }
+ ]
+}
