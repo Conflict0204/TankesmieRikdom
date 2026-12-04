@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 command -v supabase >/dev/null || { echo "Mangler Supabase CLI: brew install supabase/tap/supabase"; exit 1; }
 
 echo "==> 1/4 Database: migrasjoner (skjema, views, cron, Vault-hemmelighet)"
-supabase db push --yes
+supabase db push --linked --yes
 
 echo "==> 2/4 Edge Functions"
 supabase functions deploy ingest-newsweb --no-verify-jwt
