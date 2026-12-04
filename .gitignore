@@ -14,3 +14,5 @@ InnsideRadar-Codex*.md
 
 # Lokal supabase start-utskrift (inneholder lokale dev-nøkler)
 Development Environment Configuration.txt
+
+!web/.env.production
